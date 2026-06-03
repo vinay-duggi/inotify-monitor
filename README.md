@@ -16,7 +16,7 @@ Used by: VS Code, systemd, Dropbox, build systems,
 log monitors, security tools.
 
 ## How it Works
-
+```text
 Application          Linux Kernel
 │                     │
 ├─ inotify_init1() ──→│ Create inotify instance (fd)
@@ -33,7 +33,7 @@ Application          Linux Kernel
 ├─ Process event      │
 │                     │
 └─ close(fd) ────────→│ Remove all watches, free resources
-
+```
 ## Events Monitored
 
 | Event | Description |
